@@ -8,7 +8,7 @@ const path = require("path");
 const PORT = process.env.PORT || 3000;
 const publicDir = path.join(__dirname, "public");
 
-const gameFile = "naruto_shinobi_ultimate_duelos_codigo_organizado.html";
+const gameFile = "index.html";
 
 const rooms = new Map();
 const clients = new Map();
